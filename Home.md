@@ -1,0 +1,5 @@
+# NaturalLanguageGenerator Documentation - Home
+Welcome. The *Tinkering with AI* project aims to produce two sets of natural sounding English sentences from two different corpora -- one collected from the public that contains noise and fragments and one that consists of prewritten, grammatically correct complete sentences. The purpose of this project is to evaluate the two sets of results based on the grammatical correctness and comprehensibility of the sentences and see if different inputs will alter the quality of the outputs of an NLP program.
+
+## The Package
+Jemoka/NaturalLanguageGenerator is a Python3.6 library that is the central "brain" behind the project. It takes string arrays and analyzes them with a selection of algorithms to form sentences. It is easily extended to work with different algorithms under the same central interface.
